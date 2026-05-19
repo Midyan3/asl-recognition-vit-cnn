@@ -1,0 +1,22 @@
+# Install PyTorch with CUDA 11.8:
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+#
+# Then install remaining dependencies:
+# pip install -r requirements.txt
+
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+torchaudio==2.7.1+cu118
+transformers==5.7.0
+accelerate==1.13.0
+datasets==4.8.5
+albumentations==2.0.8
+opencv-python==4.13.0.92
+mediapipe==0.10.35
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+numpy==2.3.3
+tqdm==4.67.1
+Pillow==12.1.1
+safetensors==0.7.0
