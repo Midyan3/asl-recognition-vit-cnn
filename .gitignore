@@ -1,0 +1,16 @@
+# Dataset
+ASL_Alphabet_Dataset/
+
+# Trained model weights
+*.pth
+
+# MediaPipe model
+hand_landmarker.task
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
